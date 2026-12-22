@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "doiskin",
+  "version": "1.0",
+  "name": "Doi Skin",
+  "environment": "client",
+  "mixins": ["doiskin.mixins.json"],
+  "depends": { "minecraft": "1.21.2", "fabricloader": ">=0.16.0" }
+}
