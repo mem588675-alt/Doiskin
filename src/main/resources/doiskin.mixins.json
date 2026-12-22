@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "doiskin.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SkinMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
